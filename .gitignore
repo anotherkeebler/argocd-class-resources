@@ -1,1 +1,4 @@
 platform/clusters/*-secret.yaml
+/SCRATCH/
+/CREDENTIALS/
+/.vscode/
